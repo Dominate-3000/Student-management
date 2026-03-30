@@ -21,9 +21,11 @@
 ## Ảnh minh họa kết quả
 
 ### 1. Khu vực thêm mới Sinh viên (Backend)
-![Backend CPT và Meta Box](Link_anh_chup_man_hinh_backend_cua_ban_tai_day)
+![Backend CPT và Meta Box](<img width="1903" height="1064" alt="Ảnh chụp màn hình 2026-03-30 190549" src="https://github.com/user-attachments/assets/85ad3a90-0a7b-46f4-b584-072ea82d31b2" />
+)
 *(Ghi chú: Ảnh chụp màn hình giao diện nhập liệu Sinh viên)*
 
 ### 2. Bảng hiển thị Sinh viên (Frontend)
-![Frontend Shortcode Table](Link_anh_chup_man_hinh_frontend_cua_ban_tai_day)
+
+![Frontend Shortcode Table](<img width="1913" height="1022" alt="Ảnh chụp màn hình 2026-03-30 190751" src="https://github.com/user-attachments/assets/1b78ec32-ff1f-4e00-be0f-d27af632f1d5" />)
 *(Ghi chú: Ảnh chụp màn hình bảng danh sách hiển thị ngoài page)*
